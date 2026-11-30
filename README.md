@@ -35,6 +35,7 @@ If you want to contribute, please read the [contribution guidelines](https://git
 
 ### Website
 * [CP-Algorithms](https://cp-algorithms.com/) - Algorithms and data structures are especially popular in the field of competitive programming.
+* [Breakpoint: Competitive Programming Websites & Contests](https://breakpoint.games/competitive) - Guide to online judges and contest sites, grouped by how you train: rated weekly rounds, topic problem sets, olympiad judges and heuristic contests.
 
 ### Book
 - [Steven Halim. Competitive Programming book](https://cpbook.net/)
