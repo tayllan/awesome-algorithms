@@ -88,6 +88,7 @@ If you want to contribute, please read the [contribution guidelines](https://git
 * [CLRS in short](https://sinon.org/algorithms//#data-structures)
 * [Rice university DS course in short](https://web.archive.org/web/20260204101050/https://www.clear.rice.edu/comp160/data1.html)
 * [Algo Deck](https://github.com/teivah/algodeck/) - An open-source collection of +200 algorithmic cards.
+* [AlgoSimplified DSA Patterns](https://algosimplified.dev/dsa-patterns/) - 29 coding-interview patterns with the signals, a template and tagged LeetCode problems for each.
 
 ## Related Awesome List
 
