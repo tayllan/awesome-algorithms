@@ -35,6 +35,7 @@ If you want to contribute, please read the [contribution guidelines](https://git
 
 ### Website
 * [CP-Algorithms](https://cp-algorithms.com/) - Algorithms and data structures are especially popular in the field of competitive programming.
+* [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Free MCP server for querying arXiv computer science and algorithms preprints.
 
 ### Book
 - [Steven Halim. Competitive Programming book](https://cpbook.net/)
