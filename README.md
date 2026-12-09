@@ -88,6 +88,7 @@ If you want to contribute, please read the [contribution guidelines](https://git
 * [CLRS in short](https://sinon.org/algorithms//#data-structures)
 * [Rice university DS course in short](https://web.archive.org/web/20260204101050/https://www.clear.rice.edu/comp160/data1.html)
 * [Algo Deck](https://github.com/teivah/algodeck/) - An open-source collection of +200 algorithmic cards.
+* [LeetCode Patterns](https://github.com/Ralpberry-Labs/leetcode-patterns) - The 20 common coding interview patterns with tested Python templates, recognition signals, pitfalls and 100 example problems.
 
 ## Related Awesome List
 
