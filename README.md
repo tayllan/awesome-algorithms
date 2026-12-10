@@ -88,6 +88,7 @@ If you want to contribute, please read the [contribution guidelines](https://git
 * [CLRS in short](https://sinon.org/algorithms//#data-structures)
 * [Rice university DS course in short](https://web.archive.org/web/20260204101050/https://www.clear.rice.edu/comp160/data1.html)
 * [Algo Deck](https://github.com/teivah/algodeck/) - An open-source collection of +200 algorithmic cards.
+* [DSA Cheatsheet](https://github.com/Dash10107/dsa-cheatsheet) - CI-verified data structure, algorithm, and competitive programming templates in Python, C++20, and Java (including Library Checker tests, searchable handbook docs, CLI, and VS Code snippets).
 
 ## Related Awesome List
 
