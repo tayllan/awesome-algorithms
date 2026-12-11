@@ -30,6 +30,7 @@ If you want to contribute, please read the [contribution guidelines](https://git
 * [See Algorithms](https://see-algorithms.com/) – Visualizes algorithms and lets users create and share custom graphs and binary trees.
 * [leetcode-py](https://github.com/wislertt/leetcode-py) - Generates local LeetCode practice environments in Python, with Graphviz diagrams of trees, linked lists, and graphs in Jupyter and a parametrized pytest suite per problem.
 * [DSA View View](https://dsa-view-view.vercel.app/) - Runs your own TypeScript algorithm functions in the browser and shows arrays, matrices, trees, linked lists, stacks, and pointers changing step by step, with built-in LeetCode-style examples.
+* [pseudoscope](https://github.com/GritHat/pseudoscope) - Runs your own pseudocode in the terminal step by step, forwards and backwards, drawing arrays, lists and trees as they change; reads Cormen-style (CLRS) pseudocode and several other dialects, and translates it to seven languages.
 
 ## Programming Contest
 
