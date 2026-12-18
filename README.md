@@ -31,6 +31,7 @@ If you want to contribute, please read the [contribution guidelines](https://git
 * [leetcode-py](https://github.com/wislertt/leetcode-py) - Generates local LeetCode practice environments in Python, with Graphviz diagrams of trees, linked lists, and graphs in Jupyter and a parametrized pytest suite per problem.
 * [DSA View View](https://dsa-view-view.vercel.app/) - Runs your own TypeScript algorithm functions in the browser and shows arrays, matrices, trees, linked lists, stacks, and pointers changing step by step, with built-in LeetCode-style examples.
 * [pseudoscope](https://github.com/GritHat/pseudoscope) - Runs your own pseudocode in the terminal step by step, forwards and backwards, drawing arrays, lists and trees as they change; reads Cormen-style (CLRS) pseudocode and several other dialects, and translates it to seven languages.
+* [BVH Construction & Traversal Lab](https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy#lab) - Races a midpoint-split bounding volume hierarchy against a binned SAH build on the same 576-ray bundle in the browser, steps through the traversal stack one loop iteration at a time, and replays the build node by node.
 
 ## Programming Contest
 
