@@ -31,6 +31,7 @@ If you want to contribute, please read the [contribution guidelines](https://git
 * [leetcode-py](https://github.com/wislertt/leetcode-py) - Generates local LeetCode practice environments in Python, with Graphviz diagrams of trees, linked lists, and graphs in Jupyter and a parametrized pytest suite per problem.
 * [pseudoscope](https://github.com/GritHat/pseudoscope) - Runs your own pseudocode in the terminal step by step, forwards and backwards, drawing arrays, lists and trees as they change; reads Cormen-style (CLRS) pseudocode and several other dialects, and translates it to seven languages.
 * [AlgoTrace](https://algotrace.pages.dev/) - Runs your own Python solutions in the browser and animates the trees, linked lists, graphs, heaps, DP tables and call stack line by line, with all NeetCode 150 problems and short lessons on the common patterns.
+* [Leet 75, Step by Step](https://leet-visual-eosin.vercel.app/) - Animates a worked example for each LeetCode 75 problem, with a plain-language explanation and the matching Java or Python line highlighted at every step.
 
 ## Programming Contest
 
