@@ -31,6 +31,7 @@ If you want to contribute, please read the [contribution guidelines](https://git
 * [leetcode-py](https://github.com/wislertt/leetcode-py) - Generates local LeetCode practice environments in Python, with Graphviz diagrams of trees, linked lists, and graphs in Jupyter and a parametrized pytest suite per problem.
 * [pseudoscope](https://github.com/GritHat/pseudoscope) - Runs your own pseudocode in the terminal step by step, forwards and backwards, drawing arrays, lists and trees as they change; reads Cormen-style (CLRS) pseudocode and several other dialects, and translates it to seven languages.
 * [AlgoTrace](https://algotrace.pages.dev/) - Runs your own Python solutions in the browser and animates the trees, linked lists, graphs, heaps, DP tables and call stack line by line, with all NeetCode 150 problems and short lessons on the common patterns.
+* [DISCE](https://disce.pages.dev/) - Offline-capable DSA and CS foundations platform running C, C++, Java, Python, and JavaScript locally in the browser, with 330 illustrated sheets, 200 curated problems, and timed drills.
 
 ## Programming Contest
 
