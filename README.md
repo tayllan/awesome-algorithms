@@ -89,6 +89,7 @@ If you want to contribute, please read the [contribution guidelines](https://git
 * [CLRS in short](https://sinon.org/algorithms//#data-structures)
 * [Rice university DS course in short](https://web.archive.org/web/20260204101050/https://www.clear.rice.edu/comp160/data1.html)
 * [Algo Deck](https://github.com/teivah/algodeck/) - An open-source collection of +200 algorithmic cards.
+* [DSA Patterns Cheat Sheet](https://dsa-interview-master-sheet.pages.dev/cheat-sheet/) - A one-page decision guide for choosing algorithm patterns from constraints and problem clues, with examples and a free printable PDF.
 
 ## Related Awesome List
 
